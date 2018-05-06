@@ -1,3 +1,3 @@
 
-The CD capability
-Something else
+* The CD capability
+* Something else
